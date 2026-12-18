@@ -1,5 +1,5 @@
 # Computer Science and Cybersecurity
-### A Handbook for Study and Teaching
+### A Handbook for Learning and Teaching
 
 [![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc-sa/4.0/)
 [![Latest release](https://img.shields.io/github/v/release/TexAlphaWolf/Computer-Science-and-Cybersecurity)](https://github.com/TexAlphaWolf/Computer-Science-and-Cybersecurity/releases/latest)
@@ -17,12 +17,12 @@ Older versions and SHA-256 checksums are on the [Releases](https://github.com/Te
 
 ## What's inside
 
-- **42 chapters**, over 1,000 pages
+- **43 chapters** in six parts, plus four appendices (capstone projects, quick reference sheets, glossary, bibliography): over 1,000 pages
 - Explanations with worked examples and diagrams
 - Written and programming exercises, with solutions
 - Hands-on labs on networks, systems and code
 - Teacher notes: lesson timing, common mistakes, assessments
-- A final project and further reading for every chapter
+- A project and further reading for every chapter
 
 Full table of contents: [texalphawolf.dev/manuale](https://texalphawolf.dev/manuale)
 
